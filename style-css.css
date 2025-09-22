@@ -1,0 +1,241 @@
+
+.box1{background-color: rgba(45, 189, 224, 0.904);
+height: 30px;
+width: 150px;
+margin: 20px;
+border-radius: 20px;
+display: flex;
+justify-content: center;
+align-items: center;
+border: 2px solid rgb(61, 185, 88);
+box-shadow: 1px 1px 5px rgb(168, 226, 156);
+
+}
+
+.box2{background-color: rgba(45, 189, 224, 0.904);
+height: 30px;
+width: 150px;
+margin: 20px;
+border-radius: 20px;
+display: flex;
+justify-content: center;
+align-items: center;
+border: 2px solid rgb(61, 185, 88);
+box-shadow: 1px 1px 5px rgb(168, 226, 156);
+
+}
+
+.box3{background-color: rgba(45, 189, 224, 0.904);
+height: 30px;
+width: 150px;
+margin: 20px;
+border-radius: 20px;
+display: flex;
+justify-content: center;
+align-items: center;
+border: 2px solid ,rgb(61, 185, 88) ;
+box-shadow: 1px 1px 5px rgb(168, 226, 156);
+
+}
+
+.box4{background-color: rgba(45, 189, 224, 1);
+height: 30px;
+width: 150px;
+margin: 20px;
+border-radius: 20px;
+display: flex;
+justify-content: center;
+align-items: center;
+border: 2px solid rgb(61, 185, 88);
+box-shadow: 1px 1px 5px rgb(168, 226, 156);
+
+
+}
+
+.menuprincipale
+ { border: 3px solid rgba(111, 226, 117, 0.3);
+   border-radius: 2cap;
+background-color:rgb(61, 216, 107) ;
+display: flex;
+flex-direction: row;
+justify-content: center;
+justify-items: center;
+padding: 5px;
+
+height: 50px;
+margin: 10px;
+
+}
+
+
+
+
+
+
+.menuprincipale a{text-decoration: none;
+position: relative;
+bottom: 10px;
+}
+
+
+.menuprincipale a {
+  font-family: "Oswald", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: weight;
+  font-style: normal;
+  color: rgb(108, 260, 118);
+
+}
+
+.menuprincipale :hover{
+   background-color: rgb(49, 212, 98);
+   transition: 0.7s;
+   scale: 1.1;
+   color:rgb(2, 57, 70);
+ box-shadow: 5px 5px 5px rgba(70, 65, 65, 0.3);
+}
+body{margin: 0;
+padding: 0;
+background-color: rgb(253, 252, 252)}
+
+
+.bare{display: flex;
+flex-direction:column-reverse;
+background-color:rgba(19, 66, 196, 0.904);
+display: flex;
+align-items: center;
+border-bottom-left-radius: 2cap;
+border-bottom-right-radius: 2cap;}
+
+.item4 {
+color: rgba(45, 189, 224, 0.904);
+
+  font-family: "Oswald", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 700;
+  font-style: normal;
+  
+}
+
+
+
+
+ .item4{font-size: 38px;}
+
+
+
+
+.herosection{ display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+ background-color:rgba(19, 66, 196, 0.904);
+  border: 2px solid rgb(61, 185, 88);
+  border: 2px solid rgba(19, 66, 196, 0.904);
+  border-radius: 2cap;
+  margin:   20px;
+height: 400px;}
+
+
+.video{
+ 
+  display: flex;         
+  justify-content: center;
+  align-items: center;
+margin-top: 30px;
+  border-radius: 20px;   
+   overflow: hidden;
+height:350PX  ;
+width:250px ;
+border-bottom-left-radius: 0cap;
+ border-bottom-right-radius:0cap ;
+ border: 2px solid  rgb(61, 185, 88);
+ }
+
+  
+  .animaux{
+     width: 100%;            /* la vidéo prend toute la largeur */
+  height: 100%;           /* la vidéo prend toute la hauteur */
+ object-fit: fill;
+ 
+ }
+
+
+
+
+
+.bouton a{
+  border-radius: 2cap;
+  border-top-left-radius:  0cap;
+  border-top-right-radius: 0cap;
+height: 100px;
+width: 250px;
+color: rgb(2, 57, 70);
+
+  font-family: "Oswald", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 700;
+  font-style: normal;
+  
+text-decoration: none;
+
+
+background-color:rgba(45, 189, 224, 0.904) ;
+display: flex;
+justify-content: center;
+align-items: center;
+border: 2px solid rgb(61, 185, 88);
+ }
+
+ 
+
+
+
+.bouton a:hover{
+   background-color: rgb(49, 212, 98);
+   transition: 1s;
+   scale: 1;
+   color:rgb(2, 57, 70);
+ box-shadow: 5px 5px 5px rgba(70, 65, 65, 0.3);
+}
+
+.urgent{color:rgba(47, 189, 66, 0.904) ;
+  position: relative;
+  bottom: 300px;
+  font-family: "Oswald", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 700;
+  font-style: normal;
+
+}
+       
+    
+
+ 
+
+
+
+
+
+
+
+ 
+
+
+
+
+ 
+
+
+
+
+
+
+  
+
+
+
+
+
+
+
